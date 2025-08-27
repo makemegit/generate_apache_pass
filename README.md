@@ -1,6 +1,7 @@
 # generate_apache_pass
 Script for Adding/Updating directory password for Apache.
 
+# USE
 Download and run:
 ```
 wget https://raw.githubusercontent.com/makemegit/generate_apache_pass/refs/heads/main/generate_apache_pass.sh
